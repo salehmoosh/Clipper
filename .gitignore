@@ -1,0 +1,37 @@
+# Local inputs, outputs and models
+/input/
+/footage/
+/models/
+/runs/
+/audio/
+/transcripts/
+/analysis/
+/clips/
+/config.json
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.pcm
+*.mp3
+*.m4a
+*.bin
+*.gguf
+*.srt
+*.ass
+*.vtt
+*.log
+*.tmp
+
+# Local credentials and caches
+.env
+.env.*
+*.pem
+*.key
+cookies*.txt
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store

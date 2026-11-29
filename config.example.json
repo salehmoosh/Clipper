@@ -1,0 +1,7 @@
+{
+  "source": "input/recording.mp4",
+  "model": "models/ggml-base.en.bin",
+  "output": "runs/example",
+  "cpu": true,
+  "limit": 10
+}
